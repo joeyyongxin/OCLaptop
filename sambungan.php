@@ -1,9 +1,9 @@
 <?php
 
-$servername = "localhost:3307";
-$username = "root";
-$password = ""; 
-$database = "kedai"; 
+$servername = "sql206.infinityfree.com";
+$username = "if0_42753589";
+$password = "Q48g3owX4VgouyW"; 
+$database = "if0_42753589_oclaptop"; 
 
 $sambungan = new mysqli($servername, $username, $password, $database);
 
