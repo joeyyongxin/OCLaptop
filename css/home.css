@@ -1,0 +1,41 @@
+.content {
+  margin-top: 30px;
+  margin-left: 70px;
+}
+
+.title {
+  font-weight: bold;
+  text-align: center;
+  font-size: x-large;
+}
+
+.sub-title {
+  font-weight: bold;
+  font-size: large;
+}
+
+.img-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 20px;
+}
+
+.home-img {
+  width: 300px;
+  height: 250px;
+  border: solid;
+  object-fit: contain;
+}
+
+@media screen and (max-width: 1000px) {
+  .img-grid {
+    display: block;
+  }
+
+  .home-img {
+  width: 500px;
+  height: 450px;
+  border: solid;
+  object-fit: contain;
+}
+}
